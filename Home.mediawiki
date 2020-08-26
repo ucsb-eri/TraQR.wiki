@@ -2,5 +2,6 @@ Welcome to the TraQR wiki!
 
 Looking forward to seeing how this works.  It will likely be the primary location for documentation.
 
-* [[Installing]]
-* [[Configuring]]
+* [[Installing TraQR]]
+* [[Configuring TraQR]]
+* [[TraQR User Guide]]
