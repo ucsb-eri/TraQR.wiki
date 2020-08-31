@@ -1,1 +1,1 @@
-[[/images/traqr-safety.png|TraQR Safety Image]]
+[[/images/traQR-safety.png|TraQR Safety Image]]
