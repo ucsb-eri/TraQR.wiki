@@ -6,3 +6,4 @@ Looking forward to seeing how this works.  It will likely be the primary locatio
 * [[TraQR Installation]]
 * [[TraQR Configuration]]
 * [[TraQR User Guide]]
+* [[TraQR Future-Directions]]
