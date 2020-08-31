@@ -1,1 +1,1 @@
-[[images/traqr-safety.png]]
+[[/images/traqr-safety.png]]
