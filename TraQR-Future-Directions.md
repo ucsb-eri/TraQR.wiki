@@ -31,8 +31,9 @@
 * switch from md5 hash to crypt auth support
 
 ### Longer Term strategies
-* Incorporate SSO into authentication
+* Incorporate SSO into auth side
   * incorporating that at the campus level could make TraQR more useful
   * currently centered around simple and flexible, switching to SSO could complicate setup and make it less flexible for other possible users 
+* Incorporate MFA (Duo?) into auth side
 
 
