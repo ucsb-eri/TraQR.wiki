@@ -7,7 +7,7 @@
 * Add an expanded/advanced data entry point:
   * more complete idInfo and qrInfo data records to minimize site navigation when setting up new user codes
   * original form would still be used for all regen code implementations
-* Consolidate auth
+* Consolidate auth (need to phase out the original IP based auth, or leverage it differently)
   * currently using 3 different auth configs in various locations of site
     * Apache Basic Auth - 
       * restrict web access to certain locations by group/password
