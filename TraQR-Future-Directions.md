@@ -28,6 +28,7 @@
     * misuse of .htaccess by untrained users
     * security implications
   * Using .htaccess allows the config to be self-contained within the github repo
+* switch from md5 hash to crypt auth support
 
 ### Longer Term strategies
 * Incorporate SSO into authentication
