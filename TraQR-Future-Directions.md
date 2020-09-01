@@ -7,6 +7,12 @@
 * Add an expanded/advanced data entry point:
   * more complete idInfo and qrInfo data records to minimize site navigation when setting up new user codes
   * original form would still be used for all regen code implementations
+* Consolidate auth
+  * currently using 3 different auth configs in various locations of site:
+    * Apache Basic Auth - to restrict access by group/password to certain locations and completely block other locations
+    * Original IP based auth - many original documents have not been updated to use the recently added TRAQR internal auth relying on:
+      * PHP Sessions
+      * Local auth table in db
 * Improve install/config documents
   * Need to add in more info on 
 
