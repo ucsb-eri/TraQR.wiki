@@ -9,12 +9,15 @@
   * original form would still be used for all regen code implementations
 * Consolidate auth
   * currently using 3 different auth configs in various locations of site
-    * Apache Basic Auth - to restrict access by group/password to certain locations and completely block other locations
-    * TRAQR internal auth - relies on
+    * Apache Basic Auth - 
+      * restrict web access to certain locations by group/password
+      * completely block web access (but not php) to certain locations (./var/dbs, ./var/bks)
+    * TRAQR internal auth - leverages
       * PHP Sessions
+      * Login page (verifies against auth db table)
       * Local auth table in db
     * Original IP based auth
-      * many original documents have not been updated to use the recently added TRAQR internal
+      * many original documents have not been updated to use the recently added TRAQR internal auth
 * Improve install/config documents
   * Need to add in more info on 
 
