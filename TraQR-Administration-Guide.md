@@ -10,11 +10,13 @@ As of this writing (2020-09-10) there are multiple authentications and authoriza
     * Requires group admin for certain directories (Admin/Utils/(?))
     * Just plain blocks access to other directories (directories that the web server really doesn't need to access)
 * IP
+  * This was the original auth setup in TraQR
   * Check users IP address against the $GLOBALS['authorizedIPs'] var in config.php
     * If auth checks out and role is adequate, access is granted.
   * This relies on the global authorized() routine wrapping the appropriate chunks of code.
-  * The original auth was via the $GLOBALS array that just has an array of authorized IPs.  
-    * This has been reworked to provide access by Roles (see below), so is still viable and comes in handy for dev when working on the auth system itself.
+  * The original auth has been reworked to provide access by Roles (see below):
+    * Is still viable
+    * Comes in handy for dev when working on the auth system itself.
 * TRAQR
   * Checks users credentials against the auth table in the sqlite3 db.
     * If auth checks out and role is adequate, access is granted.
@@ -24,11 +26,6 @@ As of this writing (2020-09-10) there are multiple authentications and authoriza
     * user
     * crypted hash (blowfish)
     * role
-
-### Order of auth
-* HTTP Basic Auth - controls access via the server
-* IP - 
-* TRAQR - 
 
 ## User Management
 Most users of TraQR will not need accounts in TraQR.  Only those that have some administrative role will need accounts.
