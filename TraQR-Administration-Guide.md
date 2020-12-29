@@ -55,8 +55,8 @@ Paste that link into the body of an email for that user by right-clicking in the
 
 ### Regenerate Codes
 To regenerate codes of users already entered into the system:
-To generate all the codes for a particular user (multi room/building), go to the Admin tab and select “ID Table”, scroll down to the user you are looking for, and click on the “Regen QR” button
-To generate the code for only a specific room, go to the Admin tab and select “QR Table”, scroll down to the user/room combination you are looking for, and click on the “Regen QR” button
+* To generate all the codes for a particular user (multi room/building), go to the Admin tab and select “ID Table”, scroll down to the user you are looking for, and click on the “Regen QR” button
+* To generate the code for only a specific room, go to the Admin tab and select “QR Table”, scroll down to the user/room combination you are looking for, and click on the “Regen QR” button
 
 
 
@@ -65,7 +65,7 @@ To generate the code for only a specific room, go to the Admin tab and select �
 
 To view the data, from the TraQR home page, click on (or hover over) the Admin tab, and then select one of the 3 report options:
 
-Report All: This shows all entries over the entire time the data is being kept, without separating by user or day.
-Report Daily: This breaks down the data by day in chronological order
-Report Daily (Ident): This further breaks down the data by day but keeps individual user’s entries together.
+* Report All: This shows all entries over the entire time the data is being kept, without separating by user or day.
+* Report Daily: This breaks down the data by day in chronological order
+* Report Daily (Ident): This further breaks down the data by day but keeps individual user’s entries together.
 
