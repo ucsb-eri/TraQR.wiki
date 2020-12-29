@@ -38,7 +38,7 @@ Most users of TraQR will not need accounts in TraQR.  Only those that have some 
 ### Generate Codes
 To generate codes, you must have been assigned an admin role, with your IP address on file with ERI, and a login/password to get onto the admin page.
 
-From the TraQR home page (https://traqr.eri.ucsb.edu/Index.php) go the drop-down and choose “Generate New QRs”
+From the TraQR home page (https://traqr.eri.ucsb.edu/Index.php) go the drop-down and choose “Initial Identity”
 In the “Identifier” field, enter the user’s email address 
 (Order of preference: UCSB netID email address -> Other email address -> or Full name if you don’t have the email address)
 In the “Building Name #1” field, enter the user’s building (ex. Ellison). Leave off building name modifiers (ex. Building, Hall, etc.)
